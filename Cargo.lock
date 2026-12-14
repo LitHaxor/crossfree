@@ -4,8 +4,8 @@ version = 4
 
 [[package]]
 name = "compatdb-core"
-version = "0.3.1"
-source = "git+https://github.com/athei/mach9?tag=v0.3.1#39f186e88de52e1960341d9939e5bf5ebb2a889d"
+version = "0.7.0"
+source = "git+https://github.com/athei/mach9?tag=v0.7.0#fc3481a1bebc3f68809d9accfad5c4f3da9bc5af"
 
 [[package]]
 name = "d3d9-bytecode"
